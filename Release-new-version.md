@@ -13,6 +13,7 @@
 8. Merge the PR
 9. Prepare release notes (see below) and publish the release.
 10. Make an announce
+11. ❗️ To allow users to auto-upgrade for the newer version update [the discovery service](https://discover.spacemesh.io/networks.json). Point `latestSmappRelease` on the new version, aka `"0.21.0"`
 
 ## Release notes
 
