@@ -1,29 +1,101 @@
 # Releasing a new version of Smapp
 
-## Instruction
+## How to
 
-1. Start a new branch from the develop branch, name it the next version with the prefix `release-` (E.G. `release-0.21.0`)
-2. Bump a version in package.json (`"0.21.0"`)
-3. Set a desired go-sm version in `node/use-version`. This version should be already released and available on GCS.
+1. Set the release version to env var to be used later in the process (given the version to release is 0.42.0).
+
+   `export SMAPP_NEW_VERSION=0.42.0`
+
+2. Create a release branch from `develop`:
+
+   ```
+   git checkout develop
+   git checkout -b release-${SMAPP_NEW_VERSION:?}
+   ```
+
+3. Bump Smapp version in `package.json`
+
+4. Point on the required version of go-spacemesh in `node/use-version`.
+   
+   This version should be already released and available on GCS.
    CI will download the specified version.
-4. Push the branch and open PR with title `"Release v0.21.0"`
-5. When all checks are green and PR builds are ready — check them out and ensure that it seems working fine.
-6. Push the tag with corresponding version and prefix `v` (E.G. `v0.21.0`) - it will start building the release artifacts and prepare a release draft with links to the artifacts.
-7. Ensure that artifacts are accessible on GCS and work well.
-8. Merge the PR
-9. Prepare release notes (see below) and publish the release.
-10. Make an announce
-11. ❗️ To allow users to auto-upgrade for the newer version update [the discovery service](https://discover.spacemesh.io/networks.json). Point `latestSmappRelease` on the new version, aka `"0.21.0"`
+
+5. Commit and push changes:
+
+   ```
+   export NODE_VERSION=$(cat ./node/use-version)
+   git commit -a -m "chore(release): Smapp ${SMAPP_NEW_VERSION:?}, Node ${NODE_VERSION}"
+   git push --set-upstream origin release-${SMAPP_NEW_VERSION:?}
+   ```
+
+6. Open PR with the title `"Release 0.42.0"`
+
+7. When all checks are green and PR builds are ready — check them out and ensure that they work fine.
+
+8. Push the tag to build the release artifacts
+
+   `git tag v${SMAPP_NEW_VERSION:?} && git push origin v${SMAPP_NEW_VERSION:?}`
+
+   As a consequence CI will build, sign and upload release artifacts to GCS and
+   create a release draft with URLs to the artifacts.
+
+9. Ensure those release artifacts are downloadable and runnable on each platform.
+
+   If something goes wrong up to this point and you have to make a fix, then
+   delete the tag: `git tag --delete v${SMAPP_NEW_VERSION:?} &&  git push --delete origin v${SMAPP_NEW_VERSION:?}`.
+
+   In case the fix is related to this particular release (E.G. forgot to bump the Node version),
+   or release processes (something broken in release workflow) you can add commits with fixes
+   in the same branch.
+
+   Otherwise, please do fixes in the separate branches, and merge them into develop.
+   Do not forget to rebase the release branch on top of `develop`.
+
+   To run building release artifacts next time just repeat the previous step: push the tag.
+
+10. Prepare release notes (see details below) within the draft created by CI.
+
+    Better to save a draft release. In this case, we have a chance to ensure that we didn't
+    forget anything, run Smapp at least on one platform (to make screenshots), and give
+    a chance for other team members to review this release notes before it will be
+    accessible to the public.
+
+11. Merge the PR, and publish the release.
+
+12. Allow users to auto-upgrade for the newer version: update [the discovery service](https://discover.spacemesh.io/networks.json).
+
+    Point `latestSmappRelease` on the new version, aka `0.42.0`
 
 ## Release notes
 
 Here is an example of good release notes: [v0.2.2](https://github.com/spacemeshos/smapp/releases/tag/v0.2.2)
 
-And here are some rules and tips:
-1. The list of links to artifacts should be listed on the top of release notes.
-2. After it there might be a reasonable screenshot, which illustrates some changes.
-3. All changes should be listed within the "What's Changed" section.
-4. All the changes should be grouped by groups: "Features", "Bug fixes", "Chore", etc.
-5. All listed changes should have a link to PR(s) and the author.
-6. If some of the changes are breaking, then place them on top of the list and mark them with the "❗️BREAKING CHANGES❗️" prefix
-7. In case there were some pre-release builds between releases, then include a list of PRs from pre-release between as a separate list.
+Structure, rules, tips (ordered):
+
+- Links to release artifacts (keep it as is).
+
+- Optional: Eye-catching screenshot which illustrates a new feature.
+
+- "What's Changed" section.
+
+  You can use a built-in auto-generator and tweak it a little bit.
+
+  In case the release includes more than a couple of small PRs,
+  then all changes should be grouped into categories:
+
+  - "❗️Breaking changes❗️"
+  - "Features"
+  - "Bug fixes"
+  - "Chore" — for some routine like bumping dependencies, fixing ci
+  - and others if needed, do not create empty categories
+
+  Each change should be listed here with the reference to PR number and author(s).
+  
+  In case there were some pre-release builds between releases,
+  then include a list of PRs from pre-release as a separate list.
+
+  At the end of the section place a link to the full changelog from the current version to the previous one (`https://github.com/spacemeshos/smapp/compare/v0.41.0...v0.42.0`).
+
+- Contributors
+
+  As it is generated by an auto-generator. Leave here only authors that participated in PRs that are included in the release.
