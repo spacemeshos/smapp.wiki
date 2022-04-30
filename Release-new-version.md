@@ -24,7 +24,7 @@
 
    ```
    export NODE_VERSION=$(cat ./node/use-version)
-   git commit -a -m "chore(release): Smapp ${SMAPP_NEW_VERSION:?}, Node ${NODE_VERSION}"
+   git commit -a -m "release: Smapp ${SMAPP_NEW_VERSION:?}, Node ${NODE_VERSION}"
    git push --set-upstream origin release-${SMAPP_NEW_VERSION:?}
    ```
 
