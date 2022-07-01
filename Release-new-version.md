@@ -28,6 +28,10 @@
    ```
 
 6. Open PR with the title `"Release 0.42.0"`
+   
+   ```
+   Part of [release process](https://github.com/spacemeshos/smapp/wiki/Release-new-version).
+   ```
 
 7. When all checks are green and PR builds are ready — check them out and ensure that they work fine.
 
