@@ -1,4 +1,3 @@
-# Smapper
 A common User
 
 ## As Smapper, I want to create the wallet (wallet only mode)
