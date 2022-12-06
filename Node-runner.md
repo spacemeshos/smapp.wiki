@@ -1,4 +1,3 @@
-# Node-runner
 The User that runs local node
 
 ## As Node-runner, I want to create the wallet (local-node mode)
