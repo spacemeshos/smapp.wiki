@@ -1,4 +1,4 @@
-## As Smapper, I want to be able to backup my Wallet using the 12 Words method
+## As Smapper, I want to backup my Wallet using the 12 Words method
 
 Actions:
 
