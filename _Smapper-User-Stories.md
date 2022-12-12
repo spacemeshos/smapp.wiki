@@ -7,8 +7,10 @@ A common User
 * [Log out of Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-out-from-Smapp)
 * [Create the wallet (wallet only mode)](https://github.com/spacemeshos/smapp/wiki/_Create-the-wallet-only)
 * [Restart Smapp](https://github.com/spacemeshos/smapp/wiki/_Restart-Smapp)
-
-
+* [Use Smapp with no latency or high CPU/RAM usage](https://github.com/spacemeshos/smapp/wiki/_No-resources-issues)
+* [Copy my Account address](https://github.com/spacemeshos/smapp/wiki/_Copy-Account-Address)
+* [Add Contacts](https://github.com/spacemeshos/smapp/wiki/_Add-Contacts)
+* [Delete Contacts](https://github.com/spacemeshos/smapp/wiki/_Delete-Contacts)
 * [Send the SMH](https://github.com/spacemeshos/smapp/wiki/_Send-SMH)
 * [Backup my Wallet using the 12 Words method](https://github.com/spacemeshos/smapp/wiki/_Backup-with-12-Words)
 
