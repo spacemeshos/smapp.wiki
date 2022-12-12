@@ -2,8 +2,8 @@ A common User
 
 ## As Smapper, I want to...
 
-* [Install Spacemesh Application (Smapp)](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-install-Smapp)
-* [Log in to Smapp](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-log-in-to-Smapp)
+* [Install Spacemesh Application (Smapp)](https://github.com/spacemeshos/smapp/wiki/_Install-Smapp)
+* [Log in to Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-in-to-Smapp)
 * [Log out of Smapp](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-log-out-from-Smapp)
 * [Create the wallet (wallet only mode)](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-create-the-wallet-(wallet-only-mode))
 * [Restart Smapp](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-restart-Smapp)
