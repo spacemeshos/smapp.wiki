@@ -1,6 +1,11 @@
 A common User
 
-## As Smapper, I want to create the wallet (wallet only mode)
+## As Smapper, I want to...
+
+* [Send the SMH](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-send-the-SMH#as-smapper-i-want-to-send-the-smh)
+
+Create the wallet (wallet only mode)
+
 Actions:
 1. Open Smapp
 2. Click "Create"
