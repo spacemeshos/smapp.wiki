@@ -6,16 +6,12 @@ A common User
 * [Log in to Smapp](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-log-in-to-Smapp)
 * [Log out of Smapp](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-log-out-from-Smapp)
 * [Create the wallet (wallet only mode)](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-create-the-wallet-(wallet-only-mode))
+* [Restart Smapp](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-restart-Smapp)
 * [Send the SMH](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-send-the-SMH#as-smapper-i-want-to-send-the-smh)
 * [Backup my Wallet using the 12 Words method](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-backup-my-Wallet-using-the-12-Words-method)
 
 
-***
 
-
-
-
-***
 ## (Nice to have in the future) As Smapper, I want to be able to filter the Transactions log
 
 Actions:
