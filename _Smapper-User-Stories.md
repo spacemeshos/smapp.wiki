@@ -4,11 +4,14 @@ A common User
 
 * [Install Spacemesh Application (Smapp)](https://github.com/spacemeshos/smapp/wiki/_Install-Smapp)
 * [Log in to Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-in-to-Smapp)
-* [Log out of Smapp](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-log-out-from-Smapp)
-* [Create the wallet (wallet only mode)](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-create-the-wallet-(wallet-only-mode))
-* [Restart Smapp](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-restart-Smapp)
-* [Send the SMH](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-send-the-SMH#as-smapper-i-want-to-send-the-smh)
-* [Backup my Wallet using the 12 Words method](https://github.com/spacemeshos/smapp/wiki/_As-Smapper,-I-want-to-backup-my-Wallet-using-the-12-Words-method)
+* [Log out of Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-out-from-Smapp)
+* [Create the wallet (wallet only mode)](https://github.com/spacemeshos/smapp/wiki/_Create-the-wallet-only)
+* [Restart Smapp](https://github.com/spacemeshos/smapp/wiki/_Restart-Smapp)
+
+
+* [Send the SMH](https://github.com/spacemeshos/smapp/wiki/_Send-SMH)
+* [Backup my Wallet using the 12 Words method](https://github.com/spacemeshos/smapp/wiki/_Backup-with-12-Words)
+
 
 
 
