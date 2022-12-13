@@ -5,6 +5,7 @@ A common User
 * [Install Spacemesh Application (Smapp)](https://github.com/spacemeshos/smapp/wiki/_Install-Smapp)
 * [Log in to Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-in-to-Smapp)
 * [Log out of Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-out-from-Smapp)
+* [Change the password](https://github.com/spacemeshos/smapp/wiki/_Change-password)
 * [Create the wallet (wallet only mode)](https://github.com/spacemeshos/smapp/wiki/_Create-the-wallet-only)
 * [Restart Smapp](https://github.com/spacemeshos/smapp/wiki/_Restart-Smapp)
 * [Use Smapp with no latency or high CPU/RAM usage](https://github.com/spacemeshos/smapp/wiki/_No-resources-issues)
