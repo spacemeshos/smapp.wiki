@@ -3,6 +3,7 @@
 Actions:
 
 1. I go to the settings, "Display name" section. 
+1. I click the "Rename" button.
 1. I type a new name in the input field and click "Save". 
  
 
