@@ -15,6 +15,7 @@ A common User
 * [Receive SMH](https://github.com/spacemeshos/smapp/wiki/_Receive-SMH)
 * [Send the SMH](https://github.com/spacemeshos/smapp/wiki/_Send-SMH)
 * [Review Transactions log](https://github.com/spacemeshos/smapp/wiki/_Review-Transactions-log)
+* [Back up my Wallet to the file](https://github.com/spacemeshos/smapp/wiki/_Backup-to-file)
 * [Backup my Wallet using the 12 Words method](https://github.com/spacemeshos/smapp/wiki/_Backup-with-12-Words)
 * [Change the application skin](https://github.com/spacemeshos/smapp/wiki/_Change-Smapp-skin)
 * [Set Smapp to auto start](https://github.com/spacemeshos/smapp/wiki/_Smapp-Autostart)
