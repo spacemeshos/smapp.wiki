@@ -3,7 +3,7 @@ A common User
 ## As Smapper, I want to...
 
 * [Install Spacemesh Application (Smapp)](https://github.com/spacemeshos/smapp/wiki/_Install-Smapp)
-* [Log in to Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-in-to-Smapp)
+* [Login to Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-in-to-Smapp)
 * [Log out of Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-out-from-Smapp)
 * [Change the password](https://github.com/spacemeshos/smapp/wiki/_Change-password)
 * [Create the wallet (wallet only mode)](https://github.com/spacemeshos/smapp/wiki/_Create-the-wallet-only)
@@ -18,6 +18,7 @@ A common User
 * [Review Transactions log](https://github.com/spacemeshos/smapp/wiki/_Review-Transactions-log)
 * [Back up my Wallet to the file](https://github.com/spacemeshos/smapp/wiki/_Backup-to-file)
 * [Backup my Wallet using the 12 Words method](https://github.com/spacemeshos/smapp/wiki/_Backup-with-12-Words)
+* [Add an Account](https://github.com/spacemeshos/smapp/wiki/_Add-Account)
 * [Change the application skin](https://github.com/spacemeshos/smapp/wiki/_Change-Smapp-skin)
 * [Rename my Wallet](https://github.com/spacemeshos/smapp/wiki/_Rename-Wallet)
 * [Set Smapp to auto start](https://github.com/spacemeshos/smapp/wiki/_Smapp-Autostart)
