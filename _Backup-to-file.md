@@ -2,10 +2,10 @@
 
 Actions:
 
-I open the Spacemesh Application (Smapp).
-In the "Wallet" screen, if never before used, I can see a button "Backup Your Wallet" under the Wallet balance. Otherwise, I go to the settings and find the "Wallet Backup" section. I click the "Backup now" button. 
-I can see the Backup options screen, where I click "File backup". 
-I see a "Backup Existing Wallet" screen with a link to the directory where my wallet backup file was saved. 
+1. I open the Spacemesh Application (Smapp).
+1. In the "Wallet" screen, if never before used, I can see a button "Backup Your Wallet" under the Wallet balance. Otherwise, I go to the settings and find the "Wallet Backup" section. I click the "Backup now" button. 
+1. I can see the Backup options screen, where I click "File backup". 
+1. I see a "Backup Existing Wallet" screen with a link to the directory where my wallet backup file was saved. 
  
 
 
