@@ -24,7 +24,7 @@ A common User
 * [Set Smapp to auto start](https://github.com/spacemeshos/smapp/wiki/_Smapp-Autostart)
 * [Filter the Transactions log (feature suggestion)](https://github.com/spacemeshos/smapp/wiki/_Filter-Transactions)
 * [Export Transactions log (feature suggestion)](https://github.com/spacemeshos/smapp/wiki/_Export-Transactions-log)
-
+* [Report an issue](https://github.com/spacemeshos/smapp/wiki/Report-Issue)
 
 ***
 
