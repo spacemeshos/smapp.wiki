@@ -22,6 +22,7 @@ A common User
 * [Change the application skin](https://github.com/spacemeshos/smapp/wiki/_Change-Smapp-skin)
 * [Rename my Wallet](https://github.com/spacemeshos/smapp/wiki/_Rename-Wallet)
 * [Set Smapp to auto start](https://github.com/spacemeshos/smapp/wiki/_Smapp-Autostart)
+* [Create another Wallet](https://github.com/spacemeshos/smapp/wiki/_Create-another-Wallet)
 * [Filter the Transactions log (feature suggestion)](https://github.com/spacemeshos/smapp/wiki/_Filter-Transactions)
 * [Export Transactions log (feature suggestion)](https://github.com/spacemeshos/smapp/wiki/_Export-Transactions-log)
 * [Report an issue](https://github.com/spacemeshos/smapp/wiki/_Report-Issue)
