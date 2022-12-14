@@ -2,7 +2,7 @@ The User that runs the local node.
 
 As Node-runner, I want to...
 
-* Create the Wallet+Node
+* [Create a Wallet + Node](https://github.com/spacemeshos/smapp/wiki/_Create-Wallet-Node)
 * View the Spacemesh Application logs files
 * Move node data directory
 * Local node TCP and UDP port number
