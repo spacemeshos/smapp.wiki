@@ -20,7 +20,7 @@ A common User
 * [Back up my Wallet to the file](https://github.com/spacemeshos/smapp/wiki/_Backup-to-file)
 * [Restore my Wallet from the file](https://github.com/spacemeshos/smapp/wiki/_Restore-with-file)
 * [Backup my Wallet using the 12 Words method](https://github.com/spacemeshos/smapp/wiki/_Backup-with-12-Words)
-* Restore my Wallet from 12 Words
+* [Restore my Wallet from 12 Words](https://github.com/spacemeshos/smapp/wiki/_Restore-with-words)
 * [Add an Account](https://github.com/spacemeshos/smapp/wiki/_Add-Account)
 * [Change the application skin](https://github.com/spacemeshos/smapp/wiki/_Change-Smapp-skin)
 * [Rename my Wallet](https://github.com/spacemeshos/smapp/wiki/_Rename-Wallet)
