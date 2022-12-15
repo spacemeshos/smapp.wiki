@@ -21,6 +21,7 @@ A common User
 * [Add an Account](https://github.com/spacemeshos/smapp/wiki/_Add-Account)
 * [Change the application skin](https://github.com/spacemeshos/smapp/wiki/_Change-Smapp-skin)
 * [Rename my Wallet](https://github.com/spacemeshos/smapp/wiki/_Rename-Wallet)
+* [Rename my Account](https://github.com/spacemeshos/smapp/wiki/_Rename-Account)
 * [Set Smapp to auto start](https://github.com/spacemeshos/smapp/wiki/_Smapp-Autostart)
 * [Create another Wallet](https://github.com/spacemeshos/smapp/wiki/_Create-another-Wallet)
 * [Delete a Wallet](https://github.com/spacemeshos/smapp/wiki/_Delete-Wallet)
