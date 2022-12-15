@@ -12,7 +12,7 @@ A common User
 * [Copy my Account address](https://github.com/spacemeshos/smapp/wiki/_Copy-Account-Address)
 * [Add Contacts](https://github.com/spacemeshos/smapp/wiki/_Add-Contacts)
 * [Delete Contacts](https://github.com/spacemeshos/smapp/wiki/_Delete-Contacts)
-* Spawn my Wallet
+* [Spawn my Wallet](https://github.com/spacemeshos/smapp/wiki/_Spawn)
 * [Request SMH](https://github.com/spacemeshos/smapp/wiki/_Request-SMH)
 * [Receive SMH](https://github.com/spacemeshos/smapp/wiki/_Receive-SMH)
 * [Send the SMH](https://github.com/spacemeshos/smapp/wiki/_Send-SMH)
