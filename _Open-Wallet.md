@@ -13,5 +13,5 @@ Expected result:
 * All the steps are described so that a User knows what to choose and how to proceed.
 * All the help links are active and correct.
 * I am logged out from the previous Wallet.
-* The opened Wallet has a correct Account ID, Name, balance, transaction history and contacts. 
+* The opened Wallet has a correct Account ID, Name, balance, transaction history, and contacts. 
 
