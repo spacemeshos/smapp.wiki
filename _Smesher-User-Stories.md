@@ -6,7 +6,7 @@ As Smesher, I want to...
 * [Smesh](https://github.com/spacemeshos/smapp/wiki/_Smesh)
 * [Edit POS data](https://github.com/spacemeshos/smapp/wiki/_Edit-POS)
 * [Delete PoS data](https://github.com/spacemeshos/smapp/wiki/_Delete-POS)
-* Resume POS data creation
+* [Resume POS data creation](https://github.com/spacemeshos/smapp/wiki/_Resume-POS)
 * Change application mode
 
 
