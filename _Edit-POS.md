@@ -9,7 +9,7 @@ Actions:
 1. I acknowledge the message about the requirements regarding the indicated folder, and I make sure those requirements are met. 
 1. I chose one of the available options in the dropdown list in the Proof of Space size section.
 1. I choose the preferred processor and whether to pause it.
-1. On the summary screen, I check all the detail and click "Create Data".
+1. On the summary screen, I check all the details and click "Create Data".
 1. On the confirmation screen, I click "Got It" and return to the Smeshing screen.
 
 Expected result:
