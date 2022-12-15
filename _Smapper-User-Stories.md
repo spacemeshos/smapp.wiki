@@ -28,7 +28,7 @@ A common User
 * [Create a signature](https://github.com/spacemeshos/smapp/wiki/_Sign-txt)
 * [Set Smapp to auto start](https://github.com/spacemeshos/smapp/wiki/_Smapp-Autostart)
 * [Create another Wallet](https://github.com/spacemeshos/smapp/wiki/_Create-another-Wallet)
-* Open other Wallet
+* [Open other Wallet](https://github.com/spacemeshos/smapp/wiki/_Open-Wallet)
 * [Delete a Wallet](https://github.com/spacemeshos/smapp/wiki/_Delete-Wallet)
 * [Reinstall Spacemesh Application](https://github.com/spacemeshos/smapp/wiki/_Reinstall-SMAPP)
 * [Filter the Transactions log (feature suggestion)](https://github.com/spacemeshos/smapp/wiki/_Filter-Transactions)
