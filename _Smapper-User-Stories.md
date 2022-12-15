@@ -18,7 +18,7 @@ A common User
 * [Send the SMH](https://github.com/spacemeshos/smapp/wiki/_Send-SMH)
 * [Review Transactions log](https://github.com/spacemeshos/smapp/wiki/_Review-Transactions-log)
 * [Back up my Wallet to the file](https://github.com/spacemeshos/smapp/wiki/_Backup-to-file)
-* Restore my Wallet from the file
+* [Restore my Wallet from the file] (https://github.com/spacemeshos/smapp/wiki/_Restore-with-file)
 * [Backup my Wallet using the 12 Words method](https://github.com/spacemeshos/smapp/wiki/_Backup-with-12-Words)
 * Restore my Wallet from 12 Words
 * [Add an Account](https://github.com/spacemeshos/smapp/wiki/_Add-Account)
