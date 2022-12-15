@@ -16,6 +16,6 @@ Expected result:
 
 * The Smeshing screen should contain the Edit POS option. 
 * I should not be able to assign a non-empty directory, especially any folder containing the old POS data. 
-* The smashing process should be reset and starting from scratch. 
+* The Smeshing process should be reset and starting from scratch. 
 
 
