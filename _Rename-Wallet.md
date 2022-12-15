@@ -10,4 +10,4 @@ Actions:
 Expected result:
 
 * The input field accepts the input. 
-* The new name gets saved correctly and remains even after the app restart or reinstall.
+* The new name gets saved correctly and remains even after the app restart or reinstallation.
