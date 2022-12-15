@@ -4,7 +4,7 @@ As Smesher, I want to...
 
 * Set up POS data
 * Smesh
-* Edit POS data
+* [Edit POS data](https://github.com/spacemeshos/smapp/wiki/_Edit-POS)
 * Delete PoS data
 * Pause / resume POS data creation
 * Change application mode
