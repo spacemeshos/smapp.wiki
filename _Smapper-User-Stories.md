@@ -30,7 +30,7 @@ A common User
 * [Create another Wallet](https://github.com/spacemeshos/smapp/wiki/_Create-another-Wallet)
 * Open other Wallet
 * [Delete a Wallet](https://github.com/spacemeshos/smapp/wiki/_Delete-Wallet)
-* Reinstall Spacemesh Application 
+* [Reinstall Spacemesh Application](https://github.com/spacemeshos/smapp/wiki/_Reinstall-SMAPP)
 * [Filter the Transactions log (feature suggestion)](https://github.com/spacemeshos/smapp/wiki/_Filter-Transactions)
 * [Export Transactions log (feature suggestion)](https://github.com/spacemeshos/smapp/wiki/_Export-Transactions-log)
 * [Report an issue](https://github.com/spacemeshos/smapp/wiki/_Report-Issue)
