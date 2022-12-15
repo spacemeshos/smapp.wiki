@@ -3,7 +3,7 @@ The User that runs the local node and sets up smeshing
 As Smesher, I want to...
 
 * [Set up POS data](https://github.com/spacemeshos/smapp/wiki/_Setup-POS)
-* Smesh
+* [Smesh](https://github.com/spacemeshos/smapp/wiki/_Smesh)
 * [Edit POS data](https://github.com/spacemeshos/smapp/wiki/_Edit-POS)
 * [Delete PoS data](https://github.com/spacemeshos/smapp/wiki/_Delete-POS)
 * Pause/resume POS data creation
