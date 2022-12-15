@@ -8,5 +8,5 @@ Actions:
 
 Expected result:
 
-* There is an option of deleting a Wallet from settings without having to log out/restart/reinstall of the application or search for the Wallet file in the system folders. 
-* The Wallet should be deleted permanently along with the files related to it. 
+* There is an option of deleting a Wallet from settings without having to log out/restart/reinstallation of the application or search for the Wallet file in the system folders. 
+* The Wallet should be deleted permanently along with the related files. 
