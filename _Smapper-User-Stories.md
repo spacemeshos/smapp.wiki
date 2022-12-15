@@ -12,12 +12,15 @@ A common User
 * [Copy my Account address](https://github.com/spacemeshos/smapp/wiki/_Copy-Account-Address)
 * [Add Contacts](https://github.com/spacemeshos/smapp/wiki/_Add-Contacts)
 * [Delete Contacts](https://github.com/spacemeshos/smapp/wiki/_Delete-Contacts)
+* Spawn my Wallet
 * [Request SMH](https://github.com/spacemeshos/smapp/wiki/_Request-SMH)
 * [Receive SMH](https://github.com/spacemeshos/smapp/wiki/_Receive-SMH)
 * [Send the SMH](https://github.com/spacemeshos/smapp/wiki/_Send-SMH)
 * [Review Transactions log](https://github.com/spacemeshos/smapp/wiki/_Review-Transactions-log)
 * [Back up my Wallet to the file](https://github.com/spacemeshos/smapp/wiki/_Backup-to-file)
+* Restore my Wallet from the file
 * [Backup my Wallet using the 12 Words method](https://github.com/spacemeshos/smapp/wiki/_Backup-with-12-Words)
+* Restore my Wallet from 12 Words
 * [Add an Account](https://github.com/spacemeshos/smapp/wiki/_Add-Account)
 * [Change the application skin](https://github.com/spacemeshos/smapp/wiki/_Change-Smapp-skin)
 * [Rename my Wallet](https://github.com/spacemeshos/smapp/wiki/_Rename-Wallet)
@@ -25,7 +28,9 @@ A common User
 * [Create a signature](https://github.com/spacemeshos/smapp/wiki/_Sign-txt)
 * [Set Smapp to auto start](https://github.com/spacemeshos/smapp/wiki/_Smapp-Autostart)
 * [Create another Wallet](https://github.com/spacemeshos/smapp/wiki/_Create-another-Wallet)
+* Open other Wallet
 * [Delete a Wallet](https://github.com/spacemeshos/smapp/wiki/_Delete-Wallet)
+* Reinstall Spacemesh Application 
 * [Filter the Transactions log (feature suggestion)](https://github.com/spacemeshos/smapp/wiki/_Filter-Transactions)
 * [Export Transactions log (feature suggestion)](https://github.com/spacemeshos/smapp/wiki/_Export-Transactions-log)
 * [Report an issue](https://github.com/spacemeshos/smapp/wiki/_Report-Issue)
