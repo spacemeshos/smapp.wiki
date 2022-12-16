@@ -7,7 +7,4 @@ As Smesher, I want to...
 * [Edit POS data](https://github.com/spacemeshos/smapp/wiki/_Edit-POS)
 * [Delete PoS data](https://github.com/spacemeshos/smapp/wiki/_Delete-POS)
 * [Resume POS data creation](https://github.com/spacemeshos/smapp/wiki/_Resume-POS)
-* Change application mode
-
-
 * [Know the estimated reward for disk allocation](https://github.com/spacemeshos/smapp/wiki/_Know-the-reward)
