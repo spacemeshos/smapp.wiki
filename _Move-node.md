@@ -1,4 +1,4 @@
-## As Node-runner, I want to view the Spacemesh Application logs files
+## As Node-runner, I want to move the node data directory 
 
 Actions:
 
