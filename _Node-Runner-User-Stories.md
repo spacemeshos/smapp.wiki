@@ -6,5 +6,7 @@ As Node-runner, I want to...
 * [View the Spacemesh Application logs files](https://github.com/spacemeshos/smapp/wiki/_View-Logs)
 * [Move node data directory](https://github.com/spacemeshos/smapp/wiki/_Move-node)
 * [Set up the local node TCP and UDP port number](https://github.com/spacemeshos/smapp/wiki/_Change-port)
+* Change application mode
+
 
 
