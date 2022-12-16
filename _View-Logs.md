@@ -10,6 +10,6 @@ Actions:
 
 Expected result:
 * Smapp shows a clickable link to the logs file on the Network screen. 
-* The file's directory is automatically opened in the top window, even though this folder is by default hidden.
+* The file's directory is automatically opened in the top window, even though this folder is hidden by default.
 * The log file is already selected. There is also another "App Log" file. 
 * The log files contain the logs and are updated regularly. 
