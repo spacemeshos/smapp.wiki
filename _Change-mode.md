@@ -11,6 +11,6 @@ Actions:
 Expected result:
 
 * The mode should be changed.
-* The changes should be applied until the next mode change. 
+* The change should be applied and effective until the next mode change. Restarting or reinstalling Smapp shouldn’t affect it. 
 * The user should be redirected to the "Wallet screen" once the process is finalized. 
  
