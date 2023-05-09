@@ -8,6 +8,6 @@ Actions:
 
 Expected result:
 
-* There is the option to change the app skin in the settings, and at least two modes are available.
+* The option to change the app skin in the settings and at least two modes are available.
 * Once I select a skin, the layout of the whole application changes, i.e., from dark to light, etc. 
 * The new settings remain applied even after restarting the application.
