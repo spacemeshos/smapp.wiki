@@ -69,8 +69,20 @@ A common user, that uses Smapp to do some transactions or check the balance
 
 
 
-### [Node Runner](https://github.com/spacemeshos/smapp/wiki/_Node-Runner-User-Stories)
-A User, who runs the local node. Such users will surely interact with the local node, might need to check Node logs and etc. Besides this, the node-runner can run the node without smeshing.
+## [Node Runner](https://github.com/spacemeshos/smapp/wiki/_Node-Runner-User-Stories)
+A User, who runs the local node. Such users will surely interact with the local node, might need to check Node logs and etc. Besides this, the node-runner can run the node without smashing..
+
+####As Node-runner, I want to...
+
+* [Create a Wallet + Node](https://github.com/spacemeshos/smapp/wiki/_Create-Wallet-Node)
+* [View the Spacemesh Application logs files](https://github.com/spacemeshos/smapp/wiki/_View-Logs)
+* [Move node data directory](https://github.com/spacemeshos/smapp/wiki/_Move-node)
+* [Set up the local node TCP and UDP port number](https://github.com/spacemeshos/smapp/wiki/_Change-port)
+* [Change application mode](https://github.com/spacemeshos/smapp/wiki/_Change-mode)
+
+
+
+
 
 ### [Smesher](https://github.com/spacemeshos/smapp/wiki/_Smesher-User-Stories)
 A User, who runs the local node and sets up smeshing to participate in the network decentralization and get rewards for it.
