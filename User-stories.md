@@ -29,7 +29,7 @@ Describe how the User will understand that he gets the desired result
 ## [Smapper](https://github.com/spacemeshos/smapp/wiki/_Smapper-User-Stories)
 A common user, that uses Smapp to do some transactions or check the balance
 
-#### As Smapper, I want to...
+As Smapper, I want to...
 
 * [Install Spacemesh Application (Smapp)](https://github.com/spacemeshos/smapp/wiki/_Install-Smapp)
 * [Login to Smapp](https://github.com/spacemeshos/smapp/wiki/_Log-in-to-Smapp)
@@ -72,7 +72,7 @@ A common user, that uses Smapp to do some transactions or check the balance
 ## [Node Runner](https://github.com/spacemeshos/smapp/wiki/_Node-Runner-User-Stories)
 A User, who runs the local node. Such users will surely interact with the local node, might need to check Node logs and etc. Besides this, the node-runner can run the node without smashing..
 
-####As Node-runner, I want to...
+As Node-runner, I want to...
 
 * [Create a Wallet + Node](https://github.com/spacemeshos/smapp/wiki/_Create-Wallet-Node)
 * [View the Spacemesh Application logs files](https://github.com/spacemeshos/smapp/wiki/_View-Logs)
