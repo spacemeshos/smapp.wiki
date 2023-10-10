@@ -12,7 +12,7 @@ Examples:
 - all kinds of roles will unlock the wallet — define such a user story under the **Smapper** role.
 - both Smesher and Node-runner may want to check out node logs — define it under the **Node-runner** role
 
-### User Story template
+## User Story template
 ```
 Title: As Role, I want to...
 <Examples: As Smesher I want to check out when I started getting rewards / As User I want to send coins to another address>
@@ -81,8 +81,15 @@ As Node-runner, I want to...
 * [Change application mode](https://github.com/spacemeshos/smapp/wiki/_Change-mode)
 
 
-
-
-
-### [Smesher](https://github.com/spacemeshos/smapp/wiki/_Smesher-User-Stories)
+## [Smesher](https://github.com/spacemeshos/smapp/wiki/_Smesher-User-Stories)
 A User, who runs the local node and sets up smeshing to participate in the network decentralization and get rewards for it.
+
+
+As Smesher, I want to...
+
+* [Set up POS data](https://github.com/spacemeshos/smapp/wiki/_Setup-POS)
+* [Smesh](https://github.com/spacemeshos/smapp/wiki/_Smesh)
+* [Edit POS data](https://github.com/spacemeshos/smapp/wiki/_Edit-POS)
+* [Delete PoS data](https://github.com/spacemeshos/smapp/wiki/_Delete-POS)
+* [Resume POS data creation](https://github.com/spacemeshos/smapp/wiki/_Resume-POS)
+* [Know the estimated reward for disk allocation](https://github.com/spacemeshos/smapp/wiki/_Know-the-reward)
