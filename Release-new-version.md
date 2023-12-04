@@ -4,7 +4,9 @@
 
 1. Set the release version to env var to be used later in the process (given the version to release is 0.42.0).
 
-   `export SMAPP_NEW_VERSION=0.42.0`
+   ```
+   export SMAPP_NEW_VERSION=0.42.0
+   ```
 
 2. Create a release branch from `develop`:
 
@@ -37,7 +39,9 @@
 
 8. Push the tag to build the release artifacts
 
-   `git tag v${SMAPP_NEW_VERSION:?} && git push origin v${SMAPP_NEW_VERSION:?}`
+   ```
+   git tag v${SMAPP_NEW_VERSION:?} && git push origin v${SMAPP_NEW_VERSION:?}
+   ```
 
    As a consequence CI will build, sign and upload release artifacts to GCS and
    create a release draft with URLs to the artifacts.
@@ -45,7 +49,11 @@
 9. Ensure those release artifacts are downloadable and runnable on each platform.
 
    If something goes wrong up to this point and you have to make a fix, then
-   delete the tag: `git tag --delete v${SMAPP_NEW_VERSION:?} &&  git push --delete origin v${SMAPP_NEW_VERSION:?}`.
+   delete the tag:
+
+   ```
+   git tag --delete v${SMAPP_NEW_VERSION:?} &&  git push --delete origin v${SMAPP_NEW_VERSION:?}
+   ```
 
    In case the fix is related to this particular release (E.G. forgot to bump the Node version),
    or release processes (something broken in release workflow) you can add commits with fixes
