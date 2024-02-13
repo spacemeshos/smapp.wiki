@@ -23,29 +23,29 @@ Found a bug? Report it using the link in Smapp (lower right corner) or create an
 
 ## Disabling Sleep Mode on Your Computer
 
-### Windows
+**Windows**
 
-**Steps:**
-
+Steps:
 1. Open Control Panel: Press the Windows key, type "Control Panel," and press Enter.
 1. Navigate to Power Options: Click on "System and Security," then "Power Options."
 1. Edit Plan Settings: Next to your active power plan, click "Edit Plan Settings."
 1. Change Sleep Settings: Set "Put the computer to sleep" to "Never" for both "On battery" (if applicable) and "Plugged in."
 1. Save Changes: Click "Save changes" to apply your settings.
 
-### macOS
 
-**Steps:**
+**macOS**
+
+Steps:
 1. Open System Preferences: Click on the Apple menu in the top-left corner and select "System Preferences."
 1. Go to Energy Saver: Select "Energy Saver" (or "Battery" on macOS Catalina or later).
 1. Adjust Settings: For laptops, you'll have two tabs: "Battery" and "Power Adapter." Set "Turn display off after" to "Never" under both tabs.
 1. Disable Sleep: Ensure that "Prevent computer from sleeping automatically when the display is off" is checked if available.
 
-### Linux
+**Linux**
 
 The instructions for Linux can vary depending on the distribution and the desktop environment. Here is a general approach for GNOME, a common environment.
 
-**Steps:**
+Steps:
 1. Open Settings: Click on the system menu at the top right corner and select "Settings."
 1. Go to Power Management: Select "Power" from the sidebar.
 1. Change Blank Screen: Set "Blank Screen" to "Never."
