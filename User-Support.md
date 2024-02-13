@@ -21,7 +21,7 @@ Found a bug? Report it using the link in Smapp (lower right corner) or create an
 
 # How-To Guides
 
-## Disabling Sleep Mode on Your Computer
+## Disabling Sleep Mode
 
 **Windows**
 
