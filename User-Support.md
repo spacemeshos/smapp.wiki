@@ -53,7 +53,27 @@ Steps:
 
 For distributions with different environments or for more granular control, you might need to use terminal commands or edit system configuration files.
 
+---
 
+## Wallet Setup Guide
 
+1. Launch Wallet Setup: Open Smapp and click the “Setup” button in the lower right-hand corner.
 
+1. Choose Wallet Type: Select Wallet + Node, then “Standard Wallet” as your wallet type. (Note: Hardware wallets are not supported yet. For those, consider using SMCLI tool from our GitHub.)
+
+1. Select Network: Choose the network you wish to join.
+
+1. Security Setup: Decide on your security level by choosing the type of mnemonics for your wallet. Remember, this choice is permanent and affects your wallet's security and recovery options.
+
+1. Create a Password: Set up a strong password for your wallet. Note that there's no way to recover a forgotten password, so make sure to remember it or keep it stored securely.
+
+1. Wallet Generation: After setting your password, your wallet will be generated and saved as a .json file in the Spacemesh directory. You can optionally name your wallet for easier identification.
+
+1. Backup Mnemonics: Securely back up your mnemonics, either by printing them out or storing them digitally in a secure location. This step is crucial for wallet recovery in case of loss or hardware failure.
+
+1. Finish Setup: After backing up your mnemonics and ensuring you've made a correct copy, you've completed the wallet setup process.
+
+1. Synchronization: Before using your wallet, Smapp needs to synchronize with the network. Your final balance, transaction history, and rewards will only be accurately shown after this synchronization is complete. This is indicated by a green "Synced" status on the Network screen.
+
+You can start exploring Smeshing and other features in Smapp while you wait.
 
